@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/danielvm-git/big-library/compare/v1.0.3...v1.1.0) (2026-11-29)
+
+
+### Features
+
+* **deploy:** add production multi-stage Dockerfile ([ccf9aa8](https://github.com/danielvm-git/big-library/commit/ccf9aa82d282299c2fc6f34f59ea0fd5aea70ff3))
+
 ## [1.0.3](https://github.com/danielvm-git/big-library/compare/v1.0.2...v1.0.3) (2026-11-27)
 
 
