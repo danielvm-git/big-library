@@ -81,16 +81,3 @@ jobs:
           name: site
           path: dist/
           retention-days: 3
-
-  # Static Astro build -> Cloudflare Pages. (The Go MCP server under /mcp was
-  # a BigBase passthrough and already returned 404 there; it is not hosted.)
-  deploy:
-    needs: [ci-cd]
-    if: github.ref == 'refs/heads/main'
-    permissions:
-      contents: read
-    uses: danielvm-git/.github/.github/workflows/deploy-cloudflare-pages.yml@0dc0feae39d0bb932a0999ee4f8dde35fb1b702d # danielvm-git/.github main (#46)
-    with:
-      project: danielvm-library
-      domain: library.danielvm.net
-    secrets: inherit
