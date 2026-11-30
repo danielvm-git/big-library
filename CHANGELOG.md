@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/danielvm-git/big-library/compare/v1.1.0...v1.2.0) (2026-11-30)
+
+
+### Features
+
+* **analytics:** add Umami cookie-free tracking script ([2902d99](https://github.com/danielvm-git/big-library/commit/2902d9971e6312258e402edca6fa705ac7c510c5))
+
 # [1.1.0](https://github.com/danielvm-git/big-library/compare/v1.0.3...v1.1.0) (2026-11-29)
 
 
